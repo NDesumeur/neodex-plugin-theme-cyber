@@ -1,7 +1,7 @@
 {
   "id": "neodex.themecyber",
   "name": "Thème Cyberpunk",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#00f0ff",
       "third": "#ff2a6d",
       "lift": 1.4,
-      "about": "Néon jaune et cyan sur béton nocturne : coins coupés, bandes de danger, texte qui grésille."
+      "about": "Néon jaune et cyan sur béton nocturne : coins coupés, bandes de danger, texte qui grésille.",
+      "css": "cyber.css",
+      "taskbar": "cyber-barre.css"
     }
   ]
 }
