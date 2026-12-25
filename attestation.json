@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.themecyber",
   "repo": "NDesumeur/neodex-plugin-theme-cyber",
-  "version": "1.0.0",
-  "sha256": "3b778c81b0271a438c64706429403f76b326fffeb30cb9aebbc1284e5812e710",
-  "approvedAt": "2026-11-22T19:05:25.591Z",
+  "version": "1.1.0",
+  "sha256": "954f7282c2254c361d62b885494426b68d9d768c7fdf82d5116c0557ab8d0860",
+  "approvedAt": "2026-12-25T02:28:41.705Z",
   "neobase": ">=4.1.0",
-  "signature": "9khizRDxXCt9oUR6X3Q+Y5HtN4CXH7GV5d0IPbwwqE3BlPY8SwLGYePy5h3AdGAPVayYQ01eEu/aIrr7v17JCw=="
+  "signature": "/iitF+NqlcPikz12Li3EUi25cEdKeI5MBpmjUf/6h8b4NsLkDks0IHk0GmvBIGMTUYkLIic5kN9Q0mHySdLFCA=="
 }
